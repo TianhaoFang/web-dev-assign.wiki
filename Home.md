@@ -1,8 +1,8 @@
 # Overview
 
 ## Links
-* git repository for assignment: [https://github.com/TianhaoFang/web-dev-assign]
-* assignment website: [https://fang-web-dev.herokuapp.com/]
+* git repository for assignment: [https://github.com/TianhaoFang/web-dev-assign](https://github.com/TianhaoFang/web-dev-assign)
+* assignment website: [https://fang-web-dev.herokuapp.com/](https://fang-web-dev.herokuapp.com/)
 
 ## Purpose Statement
 This repository is used to submit the assignment and each assignment is in its tag
